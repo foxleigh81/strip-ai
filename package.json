@@ -51,7 +51,7 @@
     "tailwindcss": "^3.3.5",
     "terser": "^5.41.0",
     "typescript": "^5.2.2",
-    "vite": "^6.3.5",
+    "vite": "^6.3.6",
     "vite-plugin-html": "^3.2.2",
     "vitest": "^3.2.2"
   }
